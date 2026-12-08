@@ -27,7 +27,7 @@
 
 <div data-importer="music" align="center">
   <a href="https://www.last.fm/user/wesleyplz">
-    <img src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=wesleyplz&amp;radius=9" alt="Last.fm recently played" width="400" />
+    <img src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=wesleyplz&amp;count=7&amp;width=770&amp;radius=9&amp;stats=block-center&amp;footer=wave" alt="Last.fm recently played" width="770" />
   </a>
 </div>
 
