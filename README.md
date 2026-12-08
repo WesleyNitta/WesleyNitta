@@ -26,7 +26,9 @@
 ###
 
 <div data-importer="music" align="center">
-  <img src="https://spotify-recently-played-readme.vercel.app/api?count=5" alt="Spotify recently played"  />
+  <a href="https://www.last.fm/user/wesleyplz">
+    <img src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=wesleyplz&amp;radius=9" alt="Last.fm recently played" width="400" />
+  </a>
 </div>
 
 ###
